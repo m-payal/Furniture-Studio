@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Luna Fabric Sofa",
+    "category": "living",
+    "price": 899,
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?q=80&w=1600&auto=format&fit=crop",
+    "description": "A cozy 3\u2011seater with deep cushions and oak legs. Perfect for unwinding."
+  },
+  {
+    "id": 2,
+    "name": "Oakline Coffee Table",
+    "category": "living",
+    "price": 279,
+    "image": "https://images.unsplash.com/photo-1619911013257-8f1fbc919fc9?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Y29mZmVlJTIwdGFibGV8ZW58MHx8MHx8fDA%3D",
+    "description": "Solid oak surface with soft\u2011rounded edges and a handy lower shelf."
+  },
+  {
+    "id": 3,
+    "name": "Armchair",
+    "category": "living",
+    "price": 499,
+    "image": "https://images.unsplash.com/photo-1601366533287-5ee4c763ae4e?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8QXJtY2hhaXJ8ZW58MHx8MHx8fDA%3D",
+    "description": "Wide, plush, and nap\u2011approved. Upholstered in textured linen."
+  },
+  {
+    "id": 4,
+    "name": "Hush Bed Frame",
+    "category": "bedroom",
+    "price": 799,
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1600&auto=format&fit=crop",
+    "description": "Low profile platform bed with a padded headboard and slatted base."
+  },
+  {
+    "id": 5,
+    "name": "Aurora Nightstand",
+    "category": "bedroom",
+    "price": 189,
+    "image": "https://images.unsplash.com/photo-1593194632872-3d19dab6e278?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8bmlnaHRzdGFuZHxlbnwwfHwwfHx8MA%3D%3D",
+    "description": "Two drawers, soft\u2011close, matte finish. Looks good with warm lamps."
+  },
+  {
+    "id": 6,
+    "name": "Dresser",
+    "category": "bedroom",
+    "price": 549,
+    "image": "https://images.unsplash.com/photo-1603112089080-3ef8f7bb9dcf?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8RHJlc3NlcnxlbnwwfHwwfHx8MA%3D%3D",
+    "description": "Six spacious drawers, textured fronts, and metal pulls."
+  },
+  {
+    "id": 7,
+    "name": "Flow Sit\u2011Stand Desk",
+    "category": "office",
+    "price": 699,
+    "image": "https://images.unsplash.com/photo-1516387938699-a93567ec168e?q=80&w=1600&auto=format&fit=crop",
+    "description": "Electric height adjustment, cable management, and a durable laminate top."
+  },
+  {
+    "id": 8,
+    "name": "Arc Task Chair",
+    "category": "office",
+    "price": 329,
+    "image": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=1600&auto=format&fit=crop",
+    "description": "Ergonomic back, breathable mesh, and a smooth recline."
+  },
+  {
+    "id": 9,
+    "name": "Balcony Bistro Set",
+    "category": "outdoor",
+    "price": 259,
+    "image": "https://plus.unsplash.com/premium_photo-1683888725069-3b77b846ac62?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8cGF0aW8lMjBjaGFpciUyMGFuZCUyMHRhYmxlfGVufDB8fDB8fHww",
+    "description": "Two chairs and a small table in weather\u2011resistant metal."
+  },
+  {
+    "id": 10,
+    "name": "Sun\u2011Shade Lounge",
+    "category": "outdoor",
+    "price": 599,
+    "image": "https://plus.unsplash.com/premium_photo-1661503532485-cb4be7eed58e?q=80&w=2340&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "description": "Recline under a wide canopy and drift into a patio nap."
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "month": "Oct",
+    "chairs": 120,
+    "sofas": 90,
+    "desks": 60
+  },
+  {
+    "month": "Nov",
+    "chairs": 135,
+    "sofas": 95,
+    "desks": 62
+  },
+  {
+    "month": "Dec",
+    "chairs": 160,
+    "sofas": 110,
+    "desks": 70
+  },
+  {
+    "month": "Jan",
+    "chairs": 140,
+    "sofas": 120,
+    "desks": 75
+  },
+  {
+    "month": "Feb",
+    "chairs": 150,
+    "sofas": 130,
+    "desks": 80
+  },
+  {
+    "month": "Mar",
+    "chairs": 165,
+    "sofas": 145,
+    "desks": 85
+  },
+  {
+    "month": "Apr",
+    "chairs": 180,
+    "sofas": 155,
+    "desks": 90
+  },
+  {
+    "month": "May",
+    "chairs": 210,
+    "sofas": 160,
+    "desks": 95
+  },
+  {
+    "month": "Jun",
+    "chairs": 220,
+    "sofas": 170,
+    "desks": 100
+  },
+  {
+    "month": "Jul",
+    "chairs": 205,
+    "sofas": 185,
+    "desks": 108
+  },
+  {
+    "month": "Aug",
+    "chairs": 215,
+    "sofas": 190,
+    "desks": 112
+  },
+  {
+    "month": "Sep",
+    "chairs": 230,
+    "sofas": 205,
+    "desks": 120
+  }
+]

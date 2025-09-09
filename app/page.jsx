@@ -6,6 +6,7 @@ import Link from "next/link";
 import CategoryTabs from "@/components/CategoryTabs";
 import CategoryTiles from "@/components/CategoryTiles";
 import EditorialStrip from "@/components/EditorialStrip";
+import { Analytics } from "@vercel/analytics/next";
 
 export default function HomePage() {
   return (
